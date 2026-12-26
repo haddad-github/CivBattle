@@ -9,16 +9,32 @@ A Civilization V mod inspired by StarCraft 2's BattleCraft. Pick one of 43 natio
 **Status:** playable against bots. Online play is not supported yet.
 
 ## Install (Windows)
-You need Civilization V with **Gods & Kings** and **Brave New World**.
 
-1. Start Civ 5 once, reach the main menu, then quit.
-2. On this page: **Code > Download ZIP**. Extract the ZIP (right-click > Extract All).
-3. Double-click **Install.bat**. Windows may warn you because the file was downloaded.
-4. In Civ 5: **Mods**, tick **CivBattle**, **Next**, **Single Player**, **Custom Game**, **CivBattle**.
+### [⬇ Download CivBattle](https://github.com/haddad-github/CivBattle/archive/refs/heads/main.zip)
 
-To update, download again and run Install.bat again. To remove the mod, double-click **Uninstall.bat**.
+1. Click the link above and open the downloaded ZIP.
+2. Open the **CivBattle-main** folder and double-click **Install.bat**.
 
-The installer only touches the `CivBattle (v 1)` folder in `Documents\My Games\Sid Meier's Civilization 5\MODS`.
+That's it. No need to extract anything or install other programs. If Windows shows a blue "Windows protected your PC" box, click **More info**, then **Run anyway**: it appears for small downloads that Windows doesn't know.
+
+**You need** Civilization V with **Gods & Kings** and **Brave New World**, started at least once on this PC.
+
+## Start a match
+1. Start Civ 5 and click **Mods**.
+2. Tick **CivBattle**, then click **Next**.
+3. Click **Single Player**, **Custom Game**, **CivBattle**.
+4. Pick your nation and start.
+
+**Update:** download and run Install.bat again. **Remove:** double-click **Uninstall.bat** in the same folder.
+
+<details><summary>Something went wrong?</summary>
+
+- **CivBattle isn't in the Mods list:** restart Civ 5. If it's still missing, run Install.bat again and read its message.
+- **"Civ 5 has not been started on this PC yet":** start the game once, wait for the main menu, quit, and run Install.bat again.
+- **Installing by hand:** extract the ZIP and copy the folder `dist\CivBattle (v 1)` into `Documents\My Games\Sid Meier's Civilization 5\MODS`.
+
+The installer only touches that one `CivBattle (v 1)` folder.
+</details>
 
 ## How to play
 - Keys **1-4** or a click queue armies; right-click takes one back. Queued armies march out every 5 turns.
