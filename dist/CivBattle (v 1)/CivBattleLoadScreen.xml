@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context ColorSet="Beige_Black" Font="TwCenMT20" FontStyle="Shadow">
+  <!-- One nation in the picker -->
+  <Instance Name="NationInstance">
+    <Button ID="Button" Anchor="L,T" Size="54,52" Color="255,255,255,0">
+      <Box ID="Mark" Anchor="C,C" Size="52,52" Color="255,220,110,255" Hidden="1"/>
+      <Image ID="Icon" Anchor="C,C" Size="45,45" Texture="CivSymbolsColor360.dds"/>
+      <Label ID="Question" Anchor="C,C" Font="TwCenMT24" String="?"/>
+    </Button>
+  </Instance>
+  <Grid Anchor="C,C" Size="700,750" Style="Grid9DetailFive140">
+    <Label Anchor="C,T" Offset="0,50" Font="TwCenMT24" String="CivBattle"/>
+    <Label Anchor="C,T" Offset="0,82" WrapWidth="620" Font="TwCenMT18" String="Buy units for your next wave. Every 5 turns all waves march out and fight by themselves. Hold more ground past the center to wear down the enemy crystal. Kills earn glory for heroes, defenses and new ages."/>
+    <Label Anchor="C,T" Offset="0,166" String="Match"/>
+    <GridButton ID="Mode1" Anchor="C,T" Offset="-180,190" Size="170,42" Style="SmallButton" String=""/>
+    <GridButton ID="Mode2" Anchor="C,T" Offset="0,190" Size="170,42" Style="SmallButton" String=""/>
+    <GridButton ID="Mode3" Anchor="C,T" Offset="180,190" Size="170,42" Style="SmallButton" String=""/>
+    <Label ID="ModeNote" Anchor="C,T" Offset="0,236" WrapWidth="620" Font="TwCenMT18" String=""/>
+    <Label Anchor="C,T" Offset="0,268" String="Bots"/>
+    <GridButton ID="Difficulty1" Anchor="C,T" Offset="-180,292" Size="170,42" Style="SmallButton" String=""/>
+    <GridButton ID="Difficulty2" Anchor="C,T" Offset="0,292" Size="170,42" Style="SmallButton" String=""/>
+    <GridButton ID="Difficulty3" Anchor="C,T" Offset="180,292" Size="170,42" Style="SmallButton" String=""/>
+    <Label Anchor="C,T" Offset="0,346" String="Your nation"/>
+    <Stack ID="NationRow1" Anchor="C,T" Size="594,52" Offset="0,370" StackGrowth="Right" Padding="0"/>
+    <Stack ID="NationRow2" Anchor="C,T" Size="594,52" Offset="0,422" StackGrowth="Right" Padding="0"/>
+    <Stack ID="NationRow3" Anchor="C,T" Size="594,52" Offset="0,474" StackGrowth="Right" Padding="0"/>
+    <Stack ID="NationRow4" Anchor="C,T" Size="594,52" Offset="0,526" StackGrowth="Right" Padding="0"/>
+    <Image ID="NationUnit" Anchor="L,T" Offset="50,582" Size="64,64" Texture="UnitPortraitsAncientMedieval512.dds"/>
+    <Label ID="NationName" Anchor="L,T" Offset="126,590" Font="TwCenMT22" String=""/>
+    <Label ID="NationNote" Anchor="L,T" Offset="126,618" WrapWidth="520" Font="TwCenMT18" String=""/>
+    <GridButton ID="BackButton" Anchor="L,B" Offset="40,54" Size="150,40" Style="SmallButton" String="TXT_KEY_BACK_BUTTON"/>
+    <GridButton ID="StartButton" Anchor="R,B" Offset="40,52" Size="240,45" Style="BaseButton" String="TXT_KEY_START_GAME"/>
+  </Grid>
+</Context>

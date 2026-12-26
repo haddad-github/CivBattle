@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="c1b4771e-5c2d-4e0a-9f63-7a1d0be5c001" version="1">
+  <Properties>
+    <Name>CivBattle</Name>
+    <Stability>Alpha</Stability>
+    <Teaser>Tug of war: buy armies, watch them march, take the enemy city.</Teaser>
+    <Description>Buy armies that march and fight by themselves down a cross-shaped map.</Description>
+    <Authors>CivBattle</Authors>
+    <HideSetupGame>1</HideSetupGame>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
+    <SupportsSinglePlayer>1</SupportsSinglePlayer>
+    <SupportsMultiplayer>0</SupportsMultiplayer>
+    <SupportsHotSeat>0</SupportsHotSeat>
+  </Properties>
+  <Dependencies>
+    <Dlc id="6DA07636-4123-4018-B643-6575B4EC336B" minversion="0" maxversion="999" />
+  </Dependencies>
+  <References />
+  <Blocks />
+  <Files>
+    <File md5="25D58D2B65AAEC6D76FF36A288527D72" import="0">CivBattle.lua</File>
+    <File md5="9E70D8C080065BDC827CEA6ED2CBC286" import="0">CivBattle.xml</File>
+    <File md5="E13682F9C59C04C9E8EFD28340FE6CF3" import="1">CivBattle_Cross.lua</File>
+    <File md5="55578F31B2A0A4B50BDFB8040763977B" import="1">CivBattleConfig.lua</File>
+    <File md5="C867E24D7CC77F5D8991334C7C557EC2" import="0">CivBattleData.xml</File>
+    <File md5="B42DD9E4486E9337C3C8A84B80F06603" import="0">CivBattleLoadScreen.lua</File>
+    <File md5="4F1BE3A5D108BF42FE07CA1157983E43" import="0">CivBattleLoadScreen.xml</File>
+    <File md5="0EE23C87B9D26DAC08125948798C8216" import="1">CivBattleLogic.lua</File>
+    <File md5="2276BDD6B9268FDC18D0787299AE046D" import="0">CivBattleNations.xml</File>
+  </Files>
+  <Actions>
+    <OnModActivated>
+      <UpdateDatabase>CivBattleData.xml</UpdateDatabase>
+      <UpdateDatabase>CivBattleNations.xml</UpdateDatabase>
+    </OnModActivated>
+  </Actions>
+  <EntryPoints>
+    <EntryPoint type="Custom" file="CivBattleLoadScreen.xml">
+      <Name>CivBattle</Name>
+      <Description>1v1, 2v2 or free for all against bots on the cross map.</Description>
+    </EntryPoint>
+    <EntryPoint type="InGameUIAddin" file="CivBattle.xml">
+      <Name>CivBattle</Name>
+      <Description>Match rules and buy panel</Description>
+    </EntryPoint>
+  </EntryPoints>
+</Mod>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <!-- Strengths. Each age is about 1.45 times the one before, so the counter triangle is the same in every age.
+       Armies cost gold once, never upkeep. Keep in step with STATS in tests/mock_civ.lua. -->
+  <Units>
+    <Update><Set NoMaintenance="1" Combat="8" RangedCombat="0"/><Where Type="UNIT_WARRIOR"/></Update>
+    <Update><Set NoMaintenance="1" Combat="12" RangedCombat="0"/><Where Type="UNIT_SWORDSMAN"/></Update>
+    <Update><Set NoMaintenance="1" Combat="17" RangedCombat="0"/><Where Type="UNIT_LONGSWORDSMAN"/></Update>
+    <Update><Set NoMaintenance="1" Combat="11" RangedCombat="0"/><Where Type="UNIT_SPEARMAN"/></Update>
+    <Update><Set NoMaintenance="1" Combat="16" RangedCombat="0"/><Where Type="UNIT_PIKEMAN"/></Update>
+    <Update><Set NoMaintenance="1" Combat="23" RangedCombat="0"/><Where Type="UNIT_GERMAN_LANDSKNECHT"/></Update>
+    <Update><Set NoMaintenance="1" Combat="5" RangedCombat="7"/><Where Type="UNIT_ARCHER"/></Update>
+    <Update><Set NoMaintenance="1" Combat="7" RangedCombat="10"/><Where Type="UNIT_COMPOSITE_BOWMAN"/></Update>
+    <Update><Set NoMaintenance="1" Combat="10" RangedCombat="15"/><Where Type="UNIT_CROSSBOWMAN"/></Update>
+    <Update><Set NoMaintenance="1" Combat="12" RangedCombat="0"/><Where Type="UNIT_HORSEMAN"/></Update>
+    <Update><Set NoMaintenance="1" Combat="17" RangedCombat="0"/><Where Type="UNIT_KNIGHT"/></Update>
+    <Update><Set NoMaintenance="1" Combat="25" RangedCombat="0"/><Where Type="UNIT_LANCER"/></Update>
+    <Update><Set NoMaintenance="1" Combat="18" RangedCombat="0"/><Where Type="UNIT_JAPANESE_SAMURAI"/></Update>
+    <Update><Set NoMaintenance="1" Combat="20" RangedCombat="0" Moves="2"/><Where Type="UNIT_CARTHAGINIAN_FOREST_ELEPHANT"/></Update>
+    <Update><Set NoMaintenance="1" Combat="10" RangedCombat="13" Moves="2"/><Where Type="UNIT_ARABIAN_CAMELARCHER"/></Update>
+    <Update><Set NoMaintenance="1" Combat="11" RangedCombat="12"/><Where Type="UNIT_ROMAN_BALLISTA"/></Update>
+  </Units>
+  <!-- There is no iron or horses on the map; without this they would fight with a penalty. -->
+  <Unit_ResourceQuantityRequirements>
+    <Delete UnitType="UNIT_HORSEMAN"/>
+    <Delete UnitType="UNIT_SWORDSMAN"/>
+    <Delete UnitType="UNIT_KNIGHT"/>
+    <Delete UnitType="UNIT_LONGSWORDSMAN"/>
+    <Delete UnitType="UNIT_LANCER"/>
+    <Delete UnitType="UNIT_JAPANESE_SAMURAI"/>
+    <Delete UnitType="UNIT_ARABIAN_CAMELARCHER"/>
+  </Unit_ResourceQuantityRequirements>
+  <!-- Counter triangle: spears > cavalry (built into Civ) > archers > spears. -->
+  <UnitPromotions>
+    <Row>
+      <Type>PROMOTION_CIVBATTLE_ANTI_ARCHER</Type>
+      <Description>TXT_KEY_CIVBATTLE_ANTI_ARCHER</Description>
+      <Help>TXT_KEY_CIVBATTLE_ANTI_ARCHER</Help>
+      <Sound>AS2D_IF_LEVELUP</Sound>
+      <CannotBeChosen>1</CannotBeChosen>
+      <PortraitIndex>59</PortraitIndex>
+      <IconAtlas>ABILITY_ATLAS</IconAtlas>
+      <PediaType>PEDIA_ATTRIBUTES</PediaType>
+      <PediaEntry>TXT_KEY_CIVBATTLE_ANTI_ARCHER</PediaEntry>
+    </Row>
+    <Row>
+      <Type>PROMOTION_CIVBATTLE_ANTI_SPEAR</Type>
+      <Description>TXT_KEY_CIVBATTLE_ANTI_SPEAR</Description>
+      <Help>TXT_KEY_CIVBATTLE_ANTI_SPEAR</Help>
+      <Sound>AS2D_IF_LEVELUP</Sound>
+      <CannotBeChosen>1</CannotBeChosen>
+      <PortraitIndex>59</PortraitIndex>
+      <IconAtlas>ABILITY_ATLAS</IconAtlas>
+      <PediaType>PEDIA_ATTRIBUTES</PediaType>
+      <PediaEntry>TXT_KEY_CIVBATTLE_ANTI_SPEAR</PediaEntry>
+    </Row>
+    <Row>
+      <Type>PROMOTION_CIVBATTLE_AGE2</Type>
+      <Description>TXT_KEY_CIVBATTLE_AGE2</Description>
+      <Help>TXT_KEY_CIVBATTLE_AGE2</Help>
+      <Sound>AS2D_IF_LEVELUP</Sound>
+      <CannotBeChosen>1</CannotBeChosen>
+      <CombatPercent>45</CombatPercent>
+      <PortraitIndex>59</PortraitIndex>
+      <IconAtlas>ABILITY_ATLAS</IconAtlas>
+      <PediaType>PEDIA_ATTRIBUTES</PediaType>
+      <PediaEntry>TXT_KEY_CIVBATTLE_AGE2</PediaEntry>
+    </Row>
+    <Row>
+      <Type>PROMOTION_CIVBATTLE_AGE3</Type>
+      <Description>TXT_KEY_CIVBATTLE_AGE3</Description>
+      <Help>TXT_KEY_CIVBATTLE_AGE3</Help>
+      <Sound>AS2D_IF_LEVELUP</Sound>
+      <CannotBeChosen>1</CannotBeChosen>
+      <CombatPercent>110</CombatPercent>
+      <PortraitIndex>59</PortraitIndex>
+      <IconAtlas>ABILITY_ATLAS</IconAtlas>
+      <PediaType>PEDIA_ATTRIBUTES</PediaType>
+      <PediaEntry>TXT_KEY_CIVBATTLE_AGE3</PediaEntry>
+    </Row>
+  </UnitPromotions>
+  <UnitPromotions_UnitCombatMods>
+    <Row><PromotionType>PROMOTION_CIVBATTLE_ANTI_ARCHER</PromotionType><UnitCombatType>UNITCOMBAT_ARCHER</UnitCombatType><Modifier>50</Modifier></Row>
+  </UnitPromotions_UnitCombatMods>
+  <UnitPromotions_UnitClasses>
+    <Row><PromotionType>PROMOTION_CIVBATTLE_ANTI_SPEAR</PromotionType><UnitClassType>UNITCLASS_SPEARMAN</UnitClassType><Modifier>50</Modifier></Row>
+    <Row><PromotionType>PROMOTION_CIVBATTLE_ANTI_SPEAR</PromotionType><UnitClassType>UNITCLASS_PIKEMAN</UnitClassType><Modifier>50</Modifier></Row>
+    <Row><PromotionType>PROMOTION_CIVBATTLE_ANTI_SPEAR</PromotionType><UnitClassType>UNITCLASS_LANDSKNECHT</UnitClassType><Modifier>50</Modifier></Row>
+  </UnitPromotions_UnitClasses>
+  <Unit_FreePromotions>
+    <Delete UnitType="UNIT_LANCER" PromotionType="PROMOTION_FORMATION_1"/>
+    <Delete UnitType="UNIT_ROMAN_BALLISTA" PromotionType="PROMOTION_MUST_SET_UP"/>
+    <Delete UnitType="UNIT_JAPANESE_SAMURAI" PromotionType="PROMOTION_SPAWN_GENERALS_II"/>
+    <Delete UnitType="UNIT_JAPANESE_SAMURAI" PromotionType="PROMOTION_SHOCK_1"/>
+    <Delete UnitType="UNIT_CARTHAGINIAN_FOREST_ELEPHANT" PromotionType="PROMOTION_SPAWN_GENERALS_II"/>
+    <Delete UnitType="UNIT_CARTHAGINIAN_FOREST_ELEPHANT" PromotionType="PROMOTION_FEARED_ELEPHANT"/>
+    <Row><UnitType>UNIT_HORSEMAN</UnitType><PromotionType>PROMOTION_CIVBATTLE_ANTI_ARCHER</PromotionType></Row>
+    <Row><UnitType>UNIT_KNIGHT</UnitType><PromotionType>PROMOTION_CIVBATTLE_ANTI_ARCHER</PromotionType></Row>
+    <Row><UnitType>UNIT_LANCER</UnitType><PromotionType>PROMOTION_CIVBATTLE_ANTI_ARCHER</PromotionType></Row>
+    <Row><UnitType>UNIT_ARCHER</UnitType><PromotionType>PROMOTION_CIVBATTLE_ANTI_SPEAR</PromotionType></Row>
+    <Row><UnitType>UNIT_COMPOSITE_BOWMAN</UnitType><PromotionType>PROMOTION_CIVBATTLE_ANTI_SPEAR</PromotionType></Row>
+    <Row><UnitType>UNIT_CROSSBOWMAN</UnitType><PromotionType>PROMOTION_CIVBATTLE_ANTI_SPEAR</PromotionType></Row>
+    <Row><UnitType>UNIT_ARABIAN_CAMELARCHER</UnitType><PromotionType>PROMOTION_RANGE</PromotionType></Row>
+  </Unit_FreePromotions>
+  <!-- Never show the "who's winning" leaderboard popup. -->
+  <Defines>
+    <Update><Set Value="1000000"/><Where Name="PROGRESS_POPUP_TURN_FREQUENCY"/></Update>
+    <!-- Crystal damage is permanent, so every push counts. -1 cancels the +1 capitals always get. -->
+    <Update><Set Value="-1"/><Where Name="CITY_HIT_POINTS_HEALED_PER_TURN"/></Update>
+  </Defines>
+  <!-- A job that never finishes, so cities have nothing else to do. -->
+  <BuildingClasses>
+    <Row>
+      <Type>BUILDINGCLASS_CIVBATTLE_CRYSTAL</Type>
+      <Description>TXT_KEY_CIVBATTLE_CRYSTAL</Description>
+      <DefaultBuilding>BUILDING_CIVBATTLE_CRYSTAL</DefaultBuilding>
+    </Row>
+  </BuildingClasses>
+  <Buildings>
+    <Row>
+      <Type>BUILDING_CIVBATTLE_CRYSTAL</Type>
+      <BuildingClass>BUILDINGCLASS_CIVBATTLE_CRYSTAL</BuildingClass>
+      <Cost>1000000</Cost>
+      <Description>TXT_KEY_CIVBATTLE_CRYSTAL</Description>
+      <Help>TXT_KEY_CIVBATTLE_CRYSTAL_HELP</Help>
+      <ArtDefineTag>MONUMENT</ArtDefineTag>
+      <MinAreaSize>-1</MinAreaSize>
+      <HurryCostModifier>-1</HurryCostModifier>
+      <NeverCapture>true</NeverCapture>
+      <IconAtlas>BW_ATLAS_1</IconAtlas>
+      <PortraitIndex>21</PortraitIndex>
+    </Row>
+  </Buildings>
+  <Language_en_US>
+    <Row Tag="TXT_KEY_CIVBATTLE_AGE2"><Text>Iron Age: +45% strength</Text></Row>
+    <Row Tag="TXT_KEY_CIVBATTLE_AGE3"><Text>Steel Age: +110% strength</Text></Row>
+    <Row Tag="TXT_KEY_CIVBATTLE_ANTI_ARCHER"><Text>+50% against Archers</Text></Row>
+    <Row Tag="TXT_KEY_CIVBATTLE_ANTI_SPEAR"><Text>+50% against spears</Text></Row>
+    <Row Tag="TXT_KEY_CIVBATTLE_CRYSTAL"><Text>Tend the Life Crystal</Text></Row>
+    <Row Tag="TXT_KEY_CIVBATTLE_CRYSTAL_HELP"><Text>Buy armies from the CivBattle panel instead.</Text></Row>
+  </Language_en_US>
+</GameData>

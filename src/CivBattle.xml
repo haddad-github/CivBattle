@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context ColorSet="Beige_Black" Font="TwCenMT20" FontStyle="Shadow">
+  <!-- Top bar: crystals and the wave countdown -->
+  <Grid ID="TopBar" Anchor="C,T" Offset="0,0" Size="900,72" Style="Grid9FrameTurns" ConsumeMouse="1">
+    <Container ID="Cell1" Anchor="C,T" Offset="-350,8" Size="160,56" Hidden="1">
+      <Label ID="CellName1" Anchor="C,T" Offset="0,0" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Box Anchor="C,T" Offset="0,21" Size="154,12" Color="0,0,0,255">
+        <Box ID="CellFill1" Anchor="L,C" Offset="2,0" Size="150,8" Color="255,255,255,255"/>
+      </Box>
+      <Label ID="CellHealth1" Anchor="C,T" Offset="0,36" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    </Container>
+    <Container ID="Cell2" Anchor="C,T" Offset="-180,8" Size="160,56" Hidden="1">
+      <Label ID="CellName2" Anchor="C,T" Offset="0,0" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Box Anchor="C,T" Offset="0,21" Size="154,12" Color="0,0,0,255">
+        <Box ID="CellFill2" Anchor="L,C" Offset="2,0" Size="150,8" Color="255,255,255,255"/>
+      </Box>
+      <Label ID="CellHealth2" Anchor="C,T" Offset="0,36" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    </Container>
+    <Container ID="Cell3" Anchor="C,T" Offset="180,8" Size="160,56" Hidden="1">
+      <Label ID="CellName3" Anchor="C,T" Offset="0,0" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Box Anchor="C,T" Offset="0,21" Size="154,12" Color="0,0,0,255">
+        <Box ID="CellFill3" Anchor="L,C" Offset="2,0" Size="150,8" Color="255,255,255,255"/>
+      </Box>
+      <Label ID="CellHealth3" Anchor="C,T" Offset="0,36" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    </Container>
+    <Container ID="Cell4" Anchor="C,T" Offset="350,8" Size="160,56" Hidden="1">
+      <Label ID="CellName4" Anchor="C,T" Offset="0,0" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Box Anchor="C,T" Offset="0,21" Size="154,12" Color="0,0,0,255">
+        <Box ID="CellFill4" Anchor="L,C" Offset="2,0" Size="150,8" Color="255,255,255,255"/>
+      </Box>
+      <Label ID="CellHealth4" Anchor="C,T" Offset="0,36" Font="TwCenMT14" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    </Container>
+    <Label ID="WaveLabel" Anchor="C,T" Offset="0,10" Font="TwCenMT24" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    <Label ID="PushLabel" Anchor="C,T" Offset="0,42" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+  </Grid>
+  <Label ID="NewsLabel" Anchor="C,T" Offset="0,84" Font="TwCenMT22" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+  <!-- Shop -->
+  <Grid ID="Panel" Anchor="L,T" Offset="10,84" Size="356,550" Style="Grid9DetailFive140" ConsumeMouse="1">
+    <Label ID="GoldLabel" Anchor="L,T" Offset="24,50" Font="TwCenMT20" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    <Label ID="GloryLabel" Anchor="C,T" Offset="40,50" Font="TwCenMT20" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    <Label ID="ArmyLabel" Anchor="R,T" Offset="24,50" Font="TwCenMT20" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    <GridButton ID="ArmiesTab" Anchor="C,T" Offset="-82,86" Size="156,38" Style="SmallButton" String="" ToolTip="Attackers. They leave with the next wave."/>
+    <GridButton ID="CrystalTab" Anchor="C,T" Offset="82,86" Size="156,38" Style="SmallButton" String="" ToolTip="Heroes, defenses and upgrades. They cost gold and glory. Glory comes from kills."/>
+    <GridButton ID="Row1" Anchor="C,T" Offset="0,136" Size="320,52" Style="BaseButton" String="">
+      <Image ID="RowIcon1" Anchor="L,C" Offset="8,0" Size="45,45" Texture="UnitPortraitsAncientMedieval360.dds"/>
+      <Label ID="RowName1" Anchor="L,T" Offset="60,8" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowCost1" Anchor="L,B" Offset="60,7" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowQueue1" Anchor="R,C" Offset="18,0" Font="TwCenMT24" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    </GridButton>
+    <GridButton ID="Row2" Anchor="C,T" Offset="0,190" Size="320,52" Style="BaseButton" String="">
+      <Image ID="RowIcon2" Anchor="L,C" Offset="8,0" Size="45,45" Texture="UnitPortraitsAncientMedieval360.dds"/>
+      <Label ID="RowName2" Anchor="L,T" Offset="60,8" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowCost2" Anchor="L,B" Offset="60,7" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowQueue2" Anchor="R,C" Offset="18,0" Font="TwCenMT24" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    </GridButton>
+    <GridButton ID="Row3" Anchor="C,T" Offset="0,244" Size="320,52" Style="BaseButton" String="">
+      <Image ID="RowIcon3" Anchor="L,C" Offset="8,0" Size="45,45" Texture="UnitPortraitsAncientMedieval360.dds"/>
+      <Label ID="RowName3" Anchor="L,T" Offset="60,8" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowCost3" Anchor="L,B" Offset="60,7" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowQueue3" Anchor="R,C" Offset="18,0" Font="TwCenMT24" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    </GridButton>
+    <GridButton ID="Row4" Anchor="C,T" Offset="0,298" Size="320,52" Style="BaseButton" String="">
+      <Image ID="RowIcon4" Anchor="L,C" Offset="8,0" Size="45,45" Texture="UnitPortraitsAncientMedieval360.dds"/>
+      <Label ID="RowName4" Anchor="L,T" Offset="60,8" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowCost4" Anchor="L,B" Offset="60,7" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowQueue4" Anchor="R,C" Offset="18,0" Font="TwCenMT24" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    </GridButton>
+    <GridButton ID="Row5" Anchor="C,T" Offset="0,352" Size="320,52" Style="BaseButton" String="">
+      <Image ID="RowIcon5" Anchor="L,C" Offset="8,0" Size="45,45" Texture="UnitPortraitsAncientMedieval360.dds"/>
+      <Label ID="RowName5" Anchor="L,T" Offset="60,8" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowCost5" Anchor="L,B" Offset="60,7" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowQueue5" Anchor="R,C" Offset="18,0" Font="TwCenMT24" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    </GridButton>
+    <GridButton ID="Row6" Anchor="C,T" Offset="0,406" Size="320,52" Style="BaseButton" String="">
+      <Image ID="RowIcon6" Anchor="L,C" Offset="8,0" Size="45,45" Texture="UnitPortraitsAncientMedieval360.dds"/>
+      <Label ID="RowName6" Anchor="L,T" Offset="60,8" Font="TwCenMT18" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowCost6" Anchor="L,B" Offset="60,7" Font="TwCenMT16" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+      <Label ID="RowQueue6" Anchor="R,C" Offset="18,0" Font="TwCenMT24" ColorSet="Beige_Black_Alpha" FontStyle="Shadow" String=""/>
+    </GridButton>
+    <GridButton ID="AutoButton" Anchor="C,B" Offset="-108,48" Size="104,34" Style="SmallButton" String="" ToolTip="How fast turns end by themselves. You can buy at any time. Fast also skips the walking animations, which is most of the waiting with 4 players."/>
+    <GridButton ID="SoundButton" Anchor="C,B" Offset="0,48" Size="104,34" Style="SmallButton" String="" ToolTip="Turns sound effects off for this match. Music keeps playing. Your own volume setting comes back when you leave."/>
+    <GridButton ID="MenuButton" Anchor="C,B" Offset="108,48" Size="104,34" Style="SmallButton" String="Menu"/>
+  </Grid>
+</Context>
